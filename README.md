@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[MessageLinkEmbeds in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/MessageLinkEmbeds)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # MessageLinkEmbeds for Sunbird
 
 A local text preview under a message that links to another Discord message. Each excerpt shows the author, channel name when available, and counts of files, embeds and stickers. Use the original link to jump to the message.
